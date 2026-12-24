@@ -1,0 +1,22 @@
+<div itemscope itemtype="https://schema.org" style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; max-width: 800px; margin: 20px auto; padding: 24px; background: #f8f9fa; border-radius: 16px; font-family: sans-serif;">
+  
+  <img itemprop="image" src="tologon-joomartov.jpg" alt="Тологон Жоомартов (Tologon Joomartov)" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+  
+  <div style="flex: 1; min-width: 240px;">
+    <h1 itemprop="name" style="margin: 0 0 6px 0; font-size: 26px; color: #1a1a1a;">
+      Тологон Жоомартов
+    </h1>
+    <div itemprop="alternateName" style="font-size: 16px; color: #555555; margin-bottom: 10px;">
+      Tologon Joomartov / Tologon Zhoomartov
+    </div>
+    <p itemprop="jobTitle" style="margin: 0 0 8px 0; font-size: 16px; font-weight: 600; color: #0066cc;">
+      IT-специалист / Управление проектами
+    </p>
+    <p itemprop="address" style="margin: 0; font-size: 14px; color: #666666;">
+      📍 Бишкек, Кыргызстан
+    </p>
+    <link itemprop="url" href="https://github.io">
+  </div>
+
+</div>
+
